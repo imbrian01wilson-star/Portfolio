@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <header>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <span class="my-name">ابوالفضل بیگدلی</span>
+      <nav class="navbar">
+        <ul class="nav-links">
+          <li><a href="#home">خانه</a></li>
+          <li><a href="#skills">مهارت ها</a></li>
+          <li><a href="#my-projects">پروژه ها</a></li>
+          <li><a href="#about-me-section">درباره من</a></li>
+          <li><a href="#contact-me-section">ارتباط با من</a></li>
+        </ul>
+        <span class="dark-mood"><i class="fa-solid fa-moon"></i></span>
+      </nav>
+    </header>
+
+    <div class="container" id="home">
+      <img src="./images/todolist.png" alt="myphoto" />
+      <div class="about-me">
+        <h1>سلام، من ابوالفضل هستم</h1>
+        <h4>توسعه دهنده فرانت اند</h4>
+        <p>
+          من ابوالفضل بیگدلی هستم، توسعه‌دهنده‌ی فرانت‌اند و علاقه‌مند به طراحی
+          رابط‌های کاربری واکنش‌گرا. در حال حاضر روی تقویت مهارت‌هایم در HTML،
+          CSS و JavaScript کار می‌کنم و همیشه مشتاق یادگیری و انجام پروژه‌های
+          جدید هستم.
+        </p>
+        <a href="#contact-me-section" class="about-me-button"
+          >ارتباط با من <i class="fa-solid fa-arrow-left"></i
+        ></a>
+      </div>
+      <div class="socials">
+        <div class="icon">
+          <a href="https://t.me/imbrianwilson">
+            <i class="fa-brands fa-telegram"></i>
+            <span>تلگرام ></span>
+          </a>
+        </div>
+        <div class="icon">
+          <a
+            href="https://www.instagram.com/im_brianwilson?igsh=bzg2bDV0bWsxaTVu"
+          >
+            <i class="fa-brands fa-instagram"></i>
+            <span>اینستاگرام ></span>
+          </a>
+        </div>
+        <div class="icon">
+          <a href="https://github.com/imbrian01wilson-star">
+            <i class="fa-brands fa-github"></i>
+            <span>گیت هاب ></span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll">
+      <i id="mouse" class="fa-solid fa-computer-mouse"></i>
+      <span>اسکرول کنید</span>
+      <i id="arrow" class="fa-solid fa-arrow-down"></i>
+    </div>
+
+    <div class="skills" id="skills">
+      <div class="title">
+        <span>مهارت ها</span>
+        <p>سطح فنی من</p>
+      </div>
+    </div>
+
+    <div class="skills-container">
+      <div class="f-developer">
+        <span class="symbol">{ }</span>
+        <div class="f-developer-ex">
+          <h4>فرانت اند</h4>
+          <span>کمتر از 1 سال</span>
+        </div>
+      </div>
+      <div class="f-developer-deatails">
+        <div class="skill-deatails">
+          <span>90%</span>
+          <p>HTML</p>
+          <div class="progressbar">
+            <div class="html-progress"></div>
+          </div>
+        </div>
+        <div class="skill-deatails">
+          <span>70%</span>
+          <p>CSS</p>
+          <div class="progressbar">
+            <div class="css-progress"></div>
+          </div>
+        </div>
+        <div class="skill-deatails">
+          <span>50%</span>
+          <p>JavaScript</p>
+          <div class="progressbar">
+            <div class="java-script-progress"></div>
+          </div>
+        </div>
+        <div class="skill-deatails">
+          <span>10%</span>
+          <p>React</p>
+          <div class="progressbar">
+            <div class="react-progress"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="my-projects" id="my-projects">
+      <div class="title">
+        <span>پروژه ها</span>
+        <p>پروژه های من</p>
+      </div>
+    </div>
+
+    <div class="projects-container">
+      <div class="project">
+        <img src="./images/todo list.png" alt="project" />
+        <span>To-Do List</span>
+        <p>
+          یک اپلیکیشن مدیریت کارها که امکان افزودن، حذف و علامت‌گذاری وظایف را
+          فراهم می‌کند. اطلاعات در LocalStorage ذخیره می‌شود تا پس از رفرش صفحه
+          باقی بماند.
+        </p>
+        <a href="./ToDo List/index.html" class="go-to-project">مشاهده پروژه</a>
+      </div>
+
+      <div class="project">
+        <img src="./images/weather.png" alt="project" />
+        <span>To-Do List</span>
+        <p>
+          نمایش وضعیت آب‌وهوا به‌صورت آنلاین بر اساس نام شهر، شامل دما، وضعیت
+          جوی و رطوبت، با استفاده از API و پیاده‌سازی با JavaScript.
+        </p>
+        <a href="./Weather/index.html" class="go-to-project">مشاهده پروژه</a>
+      </div>
+
+      <div class="project">
+        <img src="./images/sign in.png" alt="project" />
+        <span>To-Do List</span>
+        <p>
+          فرم ورود ساده طراحی‌شده فقط با HTML و CSS. تمرکز روی طراحی رابط کاربری
+          و ریسپانسیو بودن.
+        </p>
+        <a href="./sign in/index.html" class="go-to-project">مشاهده پروژه</a>
+      </div>
+
+      <div class="project">
+        <img src="./images/minishop.png" alt="project" />
+        <span>To-Do List</span>
+        <p>
+          یک فروشگاه آنلاین ساده شامل لیست محصولات، صفحه جزئیات، سبد خرید،
+          محاسبه قیمت و تخفیف با ذخیره اطلاعات در LocalStorage.
+        </p>
+        <a href="./mini shop/home.html" class="go-to-project">مشاهده پروژه</a>
+      </div>
+    </div>
+
+    <div class="show-buttons">
+      <span class="show-more">⇓ نمایش بیشتر ⇓</span>
+      <span class="show-less" style="display: none">⇑ نمایش کمتر ⇑</span>
+    </div>
+
+    <div class="about-me-section" id="about-me-section">
+      <div class="title">
+        <span>درباره من</span>
+        <p>معرفی من</p>
+      </div>
+    </div>
+
+    <div class="about-me-container">
+      <img src="./images/todolist.png" alt="myphoto" />
+
+      <div class="about-me-main">
+        <p>
+          من ابوالفضل بیگدلی هستم، توسعه‌دهنده‌ی فرانت‌اند و علاقه‌مند به طراحی
+          رابط‌های کاربری واکنش‌گرا. در حال حاضر روی تقویت مهارت‌هایم در HTML،
+          CSS و JavaScript کار می‌کنم و همیشه مشتاق یادگیری و انجام پروژه‌های
+          جدید هستم.
+        </p>
+        <div class="about-me-deatail">
+          <div class="about-me-deatails">
+            <span>1</span>
+            <p>سال تجربه</p>
+          </div>
+          <div class="about-me-deatails">
+            <span>4</span>
+            <p>پروژه تمام شده</p>
+          </div>
+          <div class="about-me-deatails">
+            <span>0</span>
+            <p>همکاری با شرکت ها</p>
+          </div>
+        </div>
+        <a href="MyResume.pdf" class="about-me-button">مشاهده رزومه</a>
+      </div>
+    </div>
+
+    <div class="contact-me-section" id="contact-me-section">
+      <div class="title">
+        <span>ارتباط با من</span>
+        <p>تماس بگیرید</p>
+      </div>
+    </div>
+
+    <div class="contact-me-container">
+      <div class="contact-me-main">
+        <div class="call-me">
+          <i class="fa-solid fa-phone-flip"></i>
+          <span>تماس با من</span>
+          <p>0991-230-1411</p>
+        </div>
+        <div class="call-me">
+          <i class="fa-regular fa-envelope"></i>
+          <span>ایمیل</span>
+          <p>imbrian01wilson@gmail.com</p>
+        </div>
+        <div class="call-me">
+          <i class="fa-solid fa-location-dot"></i>
+          <span>آدرس</span>
+          <p>ایران - قم</p>
+        </div>
+      </div>
+
+      <form name="myform" class="contact-me-form">
+        <input
+          type="text"
+          autocomplete="additional-name"
+          name="name"
+          placeholder="نام"
+        />
+        <input
+          type="text"
+          autocomplete="email"
+          name="email"
+          placeholder="ایمیل"
+        />
+        <textarea name="message" placeholder="پیام"></textarea>
+        <button class="about-me-button">ارسال پیام</button>
+      </form>
+    </div>
+
+    <footer>
+      <div class="footer-name">
+        <h3>ابوالفضل بیگدلی</h3>
+        <p>توسعه دهنده فرانت اند</p>
+      </div>
+
+      <div class="socials">
+        <div class="icon">
+          <a href="#">
+            <i class="fa-brands fa-telegram"></i>
+            <span>تلگرام ></span>
+          </a>
+        </div>
+        <div class="icon">
+          <a href="#">
+            <i class="fa-brands fa-instagram"></i>
+            <span>اینستاگرام ></span>
+          </a>
+        </div>
+        <div class="icon">
+          <a href="#">
+            <i class="fa-brands fa-github"></i>
+            <span>گیت هاب ></span>
+          </a>
+        </div>
+      </div>
+      <span>© تمامی حقوق محفوظ است</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

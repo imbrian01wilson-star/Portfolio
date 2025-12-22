@@ -56,6 +56,10 @@ header {
     font-size: 0.7rem;
 }
 
+.logo-search input::-webkit-search-cancel-button{
+    cursor: pointer;
+}
+
 .sign-in-box {
     display: flex;
     align-items: center;
